@@ -5,6 +5,10 @@ See nearby aircraft, flight routes, aircraft types, and the last five sightings
 on a map. Optional Android TV automations interrupt artwork when aircraft pass
 nearby, then return to it afterward.
 
+![Overhead showing two simulated flights inside a three-mile boundary and the five most recent sightings](docs/display-preview.png)
+
+*Demo over Bozeman. Map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
+
 **Developer preview · MIT licensed code.** Tested on a Hisense CanvasTV with
 TV Bro. Manual package installation; not yet a HACS/UI-configured integration.
 
@@ -89,7 +93,6 @@ Positions: [adsb.fi](https://adsb.fi/). Commercial routes:
 [ADSB.lol](https://www.adsb.lol/). Optional routes:
 [Bozeman Airport](https://bozemanairport.com/flights) and
 [FlightAware AeroAPI](https://www.flightaware.com/commercial/aeroapi/).
-Maps: [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 Original code is [MIT](LICENSE). Bundled fonts, datasets and airline marks retain
 their respective terms and attribution; see [third-party notices](THIRD_PARTY_NOTICES.md).
