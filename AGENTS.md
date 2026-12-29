@@ -6,6 +6,8 @@ With Python 3, run `make serve` and open [the busy demo](http://127.0.0.1:8767/i
 
 ## Development
 
+Read the [product requirements](docs/PRD.md) and [design](docs/DESIGN.md) before product changes.
+
 - This repository owns the reusable app, HA integration, example packages and tests.
   Keep installation settings and secrets outside the public repository.
 - Use a worktree for substantive changes and `codex/` for agent branches.
