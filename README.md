@@ -8,6 +8,14 @@ nearby, then return to it afterward.
 **Developer preview · MIT licensed code.** Tested on a Hisense CanvasTV with
 TV Bro. Manual package installation; not yet a HACS/UI-configured integration.
 
+## Try it with an agent
+
+```text
+Read AGENTS.md in https://github.com/alexlmiller/overhead first.
+Run the busy aircraft demo on localhost and show me how to switch to a quiet sky.
+Skip Home Assistant setup and tell me how to stop the server.
+```
+
 ## Try the display
 
 ```sh
